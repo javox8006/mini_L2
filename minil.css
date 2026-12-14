@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+}
+.body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color:black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color:black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.minil1{
+    width: 800px;
+    max-width: 90%;
+    padding: 25px;
+    background-color: #49afef;
+}
+header{
+    text-align: center;
+    margin-bottom: 20px;
+}
+header h1{
+    margin: 0;
+    font-size: 2em;
+    color: #846bf6;
+}
+header p{
+    margin: 5px 0 0;
+    font-size: 1em;
+    color: #f44343;
+}
+.minil2{
+    background-color: #170b4f;
+    border-radius: 5px;
+}
+.min1{
+    color: #fdfafa;
+}
+.minil15{
+    background-color: #586810;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(108, 236, 117, 0.1);
+}
+.mliv{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #150714;
+    color: #fdfafa;
+    font-size: 18px;
+    text-align: left;
+    cursor: pointer;
+    transition: transform(4px) 0.4s ease, background-color 0.4s ease;
+    border-radius: 5px;
+}
+.mliv:hover:not(:disabled){
+    background-color: #f44343;
+    transform: translateY(-4px);
+}
+.correct{
+    background-color: #4caf50;
+    border-color: #4caf50;
+}
+.wrong{
+    background-color: #f44336;
+    border-color: #f44336;
+}
+#min7{
+    min-height: 20px;
+    font-weight: bold;
+}
+#min7{
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+
+}
+#min7:hover:not(:disabled){
+    background-color: #f44343;
+    
+}
+
+
+footer{
+    text-align: center;
+    color: #572ee0;
+    font-size: 15px;
+    margin-top: 20px;
+}
+#min5 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.option {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 8px;
+}

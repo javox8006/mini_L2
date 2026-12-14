@@ -1,0 +1,223 @@
+
+[
+    {
+        "id": 1,
+        "question": "Liverpool klubining uy stadioni qaysi?",
+        "options": [
+            "Old Trafford",
+            "Anfield",
+            "Etihad Stadium",
+            "Emirates Stadium"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 2,
+        "question": "Arsenal klubining laqabi qanday?",
+        "options": [
+            "The Blues",
+            "The Reds",
+            "The Gunners",
+            "The Citizens"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 3,
+        "question": "Manchester City klubining stadioni qaysi?",
+        "options": [
+            "Etihad Stadium",
+            "Anfield",
+            "Stamford Bridge",
+            "Villa Park"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 4,
+        "question": "Chelsea klubining uy stadioni qaysi?",
+        "options": [
+            "Emirates Stadium",
+            "Old Trafford",
+            "Stamford Bridge",
+            "Anfield"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 5,
+        "question": "Manchester United klubining stadioni qaysi?",
+        "options": [
+            "Etihad Stadium",
+            "Old Trafford",
+            "Tottenham Hotspur Stadium",
+            "St James' Park"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 6,
+        "question": "Tottenham klubining laqabi qanday?",
+        "options": [
+            "Spurs",
+            "Gunners",
+            "Foxes",
+            "Seagulls"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 7,
+        "question": "Newcastle United klubining stadioni qaysi?",
+        "options": [
+            "Anfield",
+            "St James' Park",
+            "Villa Park",
+            "Goodison Park"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 8,
+        "question": "Aston Villa klubining uy stadioni qaysi?",
+        "options": [
+            "Villa Park",
+            "Etihad Stadium",
+            "Emirates Stadium",
+            "Old Trafford"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 9,
+        "question": "Brighton klubining laqabi qanday?",
+        "options": [
+            "The Foxes",
+            "The Citizens",
+            "The Seagulls",
+            "The Blues"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 10,
+        "question": "Leicester City klubining laqabi qanday?",
+        "options": [
+            "The Gunners",
+            "The Foxes",
+            "The Reds",
+            "The Magpies"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 11,
+        "question": "Thierry Henry qaysi APL klubida mashhur bo'lgan?",
+        "options": [
+            "Chelsea",
+            "Liverpool",
+            "Tottenham",
+            "Manchester City"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 12,
+        "question": "Steven Gerrard qaysi klub afsonasi hisoblanadi?",
+        "options": [
+            "Liverpool",
+            "Arsenal",
+            "Chelsea",
+            "Tottenham"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 13,
+        "question": "Frank Lampard qaysi klubda mashhur bo'lgan?",
+        "options": [
+            "Manchester United",
+            "Chelsea",
+            "Newcastle United",
+            "Arsenal"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 14,
+        "question": "Wayne Rooney qaysi APL klubida mashhur bo'lgan?",
+        "options": [
+            "Liverpool",
+            "Manchester City",
+            "Manchester United",
+            "Arsenal"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 15,
+        "question": "Sergio Aguero qaysi klub safida to'p surgan?",
+        "options": [
+            "Chelsea",
+            "Manchester City",
+            "Tottenham",
+            "Leicester City"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 16,
+        "question": "Alan Shearer qaysi APL klubi bilan mashhur?",
+        "options": [
+            "Newcastle United",
+            "Arsenal",
+            "Liverpool",
+            "Chelsea"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 17,
+        "question": "Harry Kane uzoq vaqt qaysi klub safida o'ynagan?",
+        "options": [
+            "Manchester City",
+            "Liverpool",
+            "Tottenham Hotspur",
+            "Chelsea"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 18,
+        "question": "Jamie Vardy qaysi klub bilan APL chempioni bo'lgan?",
+        "options": [
+            "Arsenal",
+            "Leicester City",
+            "Manchester United",
+            "Chelsea"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 19,
+        "question": "Patrick Vieira qaysi klub sardori sifatida tanilgan?",
+        "options": [
+            "Arsenal",
+            "Liverpool",
+            "Tottenham",
+            "Everton"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 20,
+        "question": "Eric Cantona qaysi APL klubi safida mashhur bo'lgan?",
+        "options": [
+            "Chelsea",
+            "Manchester United",
+            "Newcastle United",
+            "Manchester City"
+        ],
+        "correct": 1
+    }
+]
